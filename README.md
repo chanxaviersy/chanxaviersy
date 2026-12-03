@@ -51,6 +51,13 @@ SQL views and a Tableau dashboard for customer lifetime value, funnel conversion
 
 Real-time computer vision system in OpenCV and PyTorch for human motion tracking and anomaly detection. Fine-tuned spatial-temporal features and cut false-positive inferences by 25% under varied lighting.
 
+## Open Source
+
+### [CS Curriculum Roadmap](https://github.com/chanxaviersy/cs-curriculum-roadmap)
+**Author** · 2026
+
+An open, self-study roadmap for a full computer science degree: 9 core courses, 26 electives across AI, systems, security, finance, and multimedia, plus the postgraduate streams and three portfolio project briefs. Built around the HKU BEng(CompSc) and MSc(CompSc) course sequence, but written to apply to any comparable programme. Every course links to open courseware rather than reproducing copyrighted material.
+
 ## Education
 
 ### MSc in Computer Science · Lingnan University
