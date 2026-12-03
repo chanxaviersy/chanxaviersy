@@ -56,7 +56,7 @@ Real-time computer vision system in OpenCV and PyTorch for human motion tracking
 ### [CS Curriculum Roadmap](https://github.com/chanxaviersy/cs-curriculum-roadmap)
 **Author** · 2026
 
-An open, self-study roadmap for a full computer science degree: 9 core courses, 25 electives across AI, systems, security, finance, and multimedia, plus the postgraduate streams and six portfolio project briefs. Built around the HKU BEng(CompSc) and MSc(CompSc) course sequence, but written to apply to any comparable programme. Every course links to open courseware rather than reproducing copyrighted material.
+An open, self-study roadmap for a full computer science degree: 9 core course slots, 26 electives across AI, systems, security, finance, and multimedia, plus the postgraduate streams and six portfolio project briefs. Built around the HKU BEng(CompSc) and MSc(CompSc) course sequence, but written to apply to any comparable programme. Every course links to open courseware rather than reproducing copyrighted material.
 
 ## Education
 
