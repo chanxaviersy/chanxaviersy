@@ -58,6 +58,36 @@ Real-time computer vision system in OpenCV and PyTorch for human motion tracking
 
 An open, self-study roadmap for a full computer science degree: 9 core course slots, 26 electives across AI, systems, security, finance, and multimedia, plus the postgraduate streams and six portfolio project briefs. Built around the HKU BEng(CompSc) and MSc(CompSc) course sequence, but written to apply to any comparable programme. Every course links to open courseware rather than reproducing copyrighted material.
 
+### [MarketAgent](https://github.com/chanxaviersy/MarketAgent)
+**Author** · 2026 · MSc capstone
+
+A multimodal news agent that produces event-driven trading briefs. Separates extraction from evaluation: the extractor produces claims, the evidence module weighs them, and the signal generator decides what they mean. Corroboration is counted properly — three outlets carrying one wire report count as one source — and the agent refuses to act on a single-source claim rather than guessing. Recall 1.000 and direction accuracy 1.000 on a benchmark spanning four source tiers and three modalities.
+
+### [AgentShield](https://github.com/chanxaviersy/AgentShield)
+**Author** · 2025
+
+A prompt-injection defence for tool-using LLM agents. Sanitises retrieved content, inspects every proposed tool call against the task's authorisation, and combines both into a verdict. Fully deterministic, so it can be regression-tested and its false positive rate measured: detection rate 1.000, false positive rate 0.000, utility retention 1.000.
+
+### [RegulaRAG](https://github.com/chanxaviersy/RegulaRAG)
+**Author** · 2025
+
+Retrieval-augmented question answering over financial regulations, with citations and faithfulness checking. Free-text query analysis infers the question's kind and scope, and the retrieved articles are filtered accordingly. Exact match 0.86, F1 0.86, Recall@5 0.98, MRR 0.91, faithfulness 1.00.
+
+### [DocQA](https://github.com/chanxaviersy/DocQA)
+**Author** · 2025
+
+Transformer-based extractive question answering over technical documents, with retrieval-augmented reading. A passage retriever narrows the context and the reader answers from the retrieved spans, so every answer can be traced to the text it came from. Exact match 0.72, token F1 0.73, retrieval recall@5 1.00, on a split that keeps whole documents out of both the training and test sets.
+
+### [PayGuard](https://github.com/chanxaviersy/PayGuard)
+**Author** · 2025
+
+Real-time payment fraud detection with streaming feature engineering and explainable risk scoring. A sliding-window feature store computes velocity and per-customer deviation signals for both batch training and live scoring, and a calibrated gradient boosting classifier feeds a four-tier decision policy. ROC AUC 0.995 on a chronological split, so the test set is later traffic rather than a random shuffle.
+
+### [CampusMart](https://github.com/chanxaviersy/CampusMart)
+**Author** · 2024
+
+A full-stack marketplace service for second-hand trading between students. Order state transitions are validated server-side — skipping a step, changing a completed order, or cancelling a shipped order returns `409 Conflict` — and each test runs against an isolated database so ordering never affects results.
+
 ## Education
 
 ### MSc in Computer Science · Lingnan University
@@ -76,10 +106,12 @@ Concentration in artificial intelligence and pattern recognition.
 ## Skills
 
 - **Programming:** Python, C++, SQL, HTML/CSS
-- **Machine learning:** PyTorch, TensorFlow, OpenCV, scikit-learn, NumPy, Pandas, SciPy
-- **Language and retrieval:** Hugging Face Transformers, LangChain, LlamaIndex, FAISS, Chroma, prompt design, OpenAI API
-- **Data:** PostgreSQL, MySQL, Tableau, Excel, Matplotlib, Seaborn, ETL
-- **Tools:** Git, Linux, Docker, REST APIs
+- **Machine learning:** PyTorch, TensorFlow, OpenCV, scikit-learn, NumPy, Pandas, SciPy, XGBoost-style gradient boosting
+- **Language and retrieval:** Hugging Face Transformers, LangChain, LlamaIndex, FAISS, Chroma, BM25, prompt design, OpenAI API
+- **LLM agents and security:** prompt-injection defence, agent tool-use authorisation, adversarial benchmarking, retrieval-augmented generation
+- **Backend and serving:** FastAPI, Uvicorn, SQLAlchemy, Pydantic, REST APIs, pytest
+- **Data:** PostgreSQL, MySQL, SQLite, Tableau, Excel, Matplotlib, Seaborn, ETL
+- **Tools:** Git, Linux, Docker, joblib, REST APIs
 
 ## Certifications
 
