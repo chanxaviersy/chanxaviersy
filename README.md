@@ -3,7 +3,7 @@
 **Computer Science · Data & AI**  
 Kowloon, Hong Kong
 
-[+852 5349 5387](tel:+85253495387) · [WhatsApp](https://wa.me/85292862452) · [soengyuchan@gmail.com](mailto:soengyuchan@gmail.com)
+[+852 5349 5387](tel:+85253495387) · [WhatsApp](https://wa.me/85292862452) · [chanxaviersy@gmail.com](mailto:chanxaviersy@gmail.com)
 
 MSc in Computer Science (Lingnan University, GPA 3.77) and BEng in Computer Science and Technology (South China University of Technology, First Class Honours). I build Python data pipelines and machine learning systems, from enterprise reporting and model validation to sequence models and computer vision.
 
