@@ -69,22 +69,22 @@ A multimodal news agent that produces event-driven trading briefs. Separates ext
 A prompt-injection defence for tool-using LLM agents. Sanitises retrieved content, inspects every proposed tool call against the task's authorisation, and combines both into a verdict. Fully deterministic, so it can be regression-tested and its false positive rate measured: detection rate 1.000, false positive rate 0.000, utility retention 1.000.
 
 ### [RegulaRAG](https://github.com/chanxaviersy/RegulaRAG)
-**Author** · 2025
+**Author** · 2024
 
 Retrieval-augmented question answering over financial regulations, with citations and faithfulness checking. Free-text query analysis infers the question's kind and scope, and the retrieved articles are filtered accordingly. Exact match 0.86, F1 0.86, Recall@5 0.98, MRR 0.91, faithfulness 1.00.
 
 ### [DocQA](https://github.com/chanxaviersy/DocQA)
-**Author** · 2025
+**Author** · 2022
 
 Transformer-based extractive question answering over technical documents, with retrieval-augmented reading. A passage retriever narrows the context and the reader answers from the retrieved spans, so every answer can be traced to the text it came from. Exact match 0.72, token F1 0.73, retrieval recall@5 1.00, on a split that keeps whole documents out of both the training and test sets.
 
 ### [PayGuard](https://github.com/chanxaviersy/PayGuard)
-**Author** · 2025
+**Author** · 2021
 
 Real-time payment fraud detection with streaming feature engineering and explainable risk scoring. A sliding-window feature store computes velocity and per-customer deviation signals for both batch training and live scoring, and a calibrated gradient boosting classifier feeds a four-tier decision policy. ROC AUC 0.995 on a chronological split, so the test set is later traffic rather than a random shuffle.
 
 ### [CampusMart](https://github.com/chanxaviersy/CampusMart)
-**Author** · 2024
+**Author** · 2020
 
 A full-stack marketplace service for second-hand trading between students. Order state transitions are validated server-side — skipping a step, changing a completed order, or cancelling a shipped order returns `409 Conflict` — and each test runs against an isolated database so ordering never affects results.
 
